@@ -1,0 +1,11 @@
+[package]
+name = "service-registry-core"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+name = "service_registry_core"
+path = "src/lib.rs"
+
+[dependencies]
